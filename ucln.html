@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function uocchung(a, b){
+            // let a = +prompt("nhap so thu nhat")
+            // let b= +prompt("nhap số thứ hai")
+            let uocchung_max=1
+            for (let i=1;i<=a;i++){
+                if (a%i==0 && b%i==0){
+                    uocchung_max=i
+                    // console.log(uocchung_max);
+                }
+            }
+
+            return uocchung_max;
+            // alert("uoc chung lon nhat la: "+ uocchung_max)
+            // let boichung = a*b/uocchung_max
+            // alert("boi chung nho nhat la: "+boichung)
+        }
+
+        //Hàm thực thi - ko return
+        //Hàm số học - có return
+        // uocchung_boichung(19,12);
+
+        function boichung(a, b){
+            let bc = a*b/uocchung(a,b);
+            return bc;
+        }
+
+        function ucln(a,b){
+            let mod = 0;
+            while(b != 0){
+                mod = a%b;
+                a = b;
+                b = mod;
+            }
+            return a;
+        }
+
+        // Đệ quy
+        function ucln2(a,b){
+            if(b == 0) return a;
+            return ucln2(b, a%b)
+        }
+        
+
+    </script>
+</body>
+</html>
